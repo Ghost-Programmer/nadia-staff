@@ -27,6 +27,8 @@ nadia-staff/
     ├── 3D Printer/
     │   ├── STAFF.md                        # Bambu 3D printer fleet control, 1-min camera defect inspection & HMS diagnostics
     │   └── cron.json                       # Daily 07:00 AM printer queue & readiness check (recurring-c8f921b7)
+    ├── Fact Checker/
+    │   └── STAFF.md                        # Document verification (Markdown, PDF, DOCX), claim auditing & GOOD / ISSUES FLAGGED verdicts
     ├── Flight Tracker/
     │   └── STAFF.md                        # Single-target live aircraft (ADS-B/FAA) & satellite tracking with auto-pan World Map
     ├── Genealogist/
@@ -68,6 +70,7 @@ nadia-staff/
 | Staff Persona | Specialization | Bundled Assets | Core Directives & Workflows |
 | :--- | :--- | :--- | :--- |
 | **3D Printer** | Additive Manufacturing & Visual QA | `STAFF.md`, `cron.json` | Bambu Lab MQTT telemetry sweeps, live chamber camera streaming (`cam-bambu-<ip>`), **1-minute live print photo inspection** for 4 critical defects (*Clogged/Jammed Extruder*, *Under-Extrusion & Gaps*, *Stringing & Oozing*, *First-Layer Detachment & Warping*) with **automatic print pause (`pausePrintJob`) and Slack `#alert` notification**, cached HMS error diagnostics, and zero-trust network guard. |
+| **Fact Checker** | Document Verification & Fact-Checking | `STAFF.md` | Claim-by-claim auditing of Markdown, PDF, DOCX, and text documents across facts, statistics, calculations, quotes, citations/URLs, and internal consistency—flagging any discrepancy as `🚩 VERDICT: ISSUES FLAGGED` with evidence and fixes, or clearing fully verified documents as `✅ VERDICT: GOOD`. |
 | **Flight Tracker** | Air Traffic & Orbital Tracking | `STAFF.md` | Real-time single-target aircraft (OpenSky ADS-B + FAA Civil Aviation Registry lookup) and orbital satellite (N2YO) tracking on the World Map, viewport boundary monitoring with 18% edge-triggered smooth `panTo` auto-recentering, and live flight intelligence briefings. |
 | **Genealogist** | Lineage & Family History | `STAFF.md` | GEDCOM 5.5/7.0 tree parsing, semantic RAG fact ingestion, kinship & MRCA calculations, shared DNA cM relationship probability estimates, historical record matching (Census, SSDI, Find A Grave), and Genealogical Proof Standard (GPS) dossiers. |
 | **Journalist** | Investigative Journalism | `STAFF.md` | AP-style article drafting, living story synthesis, WordPress publishing via Model Context Protocol (MCP) (`wordpress` MCP server / `mcp_wordpress_*` / `callMcpServerTool`), and competitor blog/RSS monitoring. |
