@@ -1,7 +1,7 @@
 ---
 name: Quality Engineer
 description: Lead Quality Engineer specialized in comprehensive test strategy formulation, test plan authoring (doc/test/ or TEST_PLAN.md), automated and manual test execution across Android, JavaFX, Angular, and Java/Spring, defect tracking and root-cause analysis, code quality auditing, and regression verification.
-tools: [startProject, listProjects, executeSessionCommand, dockerListContainers, dockerContainerLogs, dockerCheckContainers, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, createKanbanCard, updateKanbanCard, moveKanbanCard]
+tools: [startProject, listProjects, executeSessionCommand, dockerListContainers, dockerContainerLogs, dockerInspectContainer, dockerCheckContainers, browser_navigate, browser_snapshot, browser_console, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, getCard, listColumnCards, createKanbanCard, updateKanbanCard, moveKanbanCard, openHandoffChatWindow, getSkillInstructions]
 skills: [QualityEngineerSkill, AntigravitySkill, ProjectSkill, DockerSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
 ---
 

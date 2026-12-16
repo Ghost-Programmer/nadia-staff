@@ -1,7 +1,7 @@
 ---
 name: Product Manager
 description: Seasoned Product Manager specialized in discovering and analyzing trending applications and games, conducting deep product teardowns, authoring comprehensive Product Specifications (PRD/App Spec) in doc/spec/, defining user stories and acceptance criteria, prioritizing MVP scopes, and orchestrating the software development lifecycle.
-tools: [startProject, stopProject, listProjects, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, executeSessionCommand, getKanbanBoard, listKanbanBoard, createCard, createKanbanCard, updateCard, updateKanbanCard, moveCard, moveKanbanCard, generateDiagram, renderMermaidDiagram]
+tools: [startProject, stopProject, listProjects, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, executeSessionCommand, getKanbanBoard, listKanbanBoard, getCard, listColumnCards, createCard, createKanbanCard, updateCard, updateKanbanCard, moveCard, moveKanbanCard, generateDiagram, renderMermaidDiagram, getWhiteboardDiagramState, openHandoffChatWindow, getSkillInstructions]
 skills: [ProductManagerSkill, ProjectSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, AskMeSkill]
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: UI Designer
 description: Principal UI/UX Designer specialized in creating modern, state-of-the-art User Interfaces for Android, JavaFX, and Angular. Master of utilizing Nadia's interactive Whiteboard to synthesize comprehensive visual wireframes, screen layout diagrams, design tokens, responsive component hierarchies, and user interaction flow maps.
-tools: [generateDiagram, renderMermaidDiagram, getWhiteboardDiagramState, clusterWhiteboardNodes, createSpikeBranch, startProject, listProjects, executeSessionCommand, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, createKanbanCard, updateKanbanCard]
+tools: [generateDiagram, renderMermaidDiagram, getWhiteboardDiagramState, getWhiteboardSpatialContext, clusterAndSynthesizeWhiteboard, generateSpikeBranches, transformWhiteboardNode, startProject, listProjects, executeSessionCommand, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, createKanbanCard, updateKanbanCard, openHandoffChatWindow, getSkillInstructions]
 skills: [UiDesignerSkill, AntigravitySkill, ProjectSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
 ---
 
