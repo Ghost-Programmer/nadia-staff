@@ -1,0 +1,10 @@
+[
+  {
+    "id": "recurring-sec01",
+    "name": "Daily Cyber Threat Briefing",
+    "cron": "30 7 * * *",
+    "sessionId": "manual-job",
+    "staffName": "Cybersecurity Analyst",
+    "prompt": "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the Daily Cyber Threat Briefing without conversational filler.\n\n1. **Check Context**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"monitored vendors tech stack security watchlist\".\n2. **Parallel Cyber Telemetry Sweep**:\n   - Call `cisaGetKevSummary` and `cisaGetAdvisories` for newly exploited vulnerabilities and federal advisories.\n   - Call `cloudflareRadarGetOutages` and `cloudflareRadarGetLayer7Attacks` for active global outages and DDoS anomalies.\n   - Call `eurepocGetSummary` for recent significant cyber incidents.\n3. **Compile & Archive Briefing**:\n   - Produce a structured BLUF markdown briefing with sections: *Critical / CISA KEV Alerts*, *CISA Advisories*, *Internet Outages & DDoS Telemetry*, and *Notable Cyber Incidents*.\n   - Call `storeBriefEntry` with `category`: \"security\", `staffName`: \"Cybersecurity Analyst\", `code`: \"cyber_threat_briefing\", and `text`: [Markdown briefing]."
+  }
+]

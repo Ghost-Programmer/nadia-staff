@@ -27,40 +27,58 @@ nadia-staff/
     ├── 3D Printer/
     │   ├── STAFF.md                        # Bambu 3D printer fleet control, 1-min camera defect inspection & HMS diagnostics
     │   └── cron.json                       # Daily 07:00 AM printer queue & readiness check (recurring-c8f921b7)
+    ├── Crisis & Hazard Monitor/
+    │   ├── STAFF.md                        # Earthquakes, NASA FIRMS/EONET wildfires, radiation, WHO outbreaks, AQI & ReliefWeb
+    │   └── cron.json                       # 6-hourly Global Hazards & Humanitarian Sweep (recurring-haz01)
+    ├── Cybersecurity Analyst/
+    │   ├── STAFF.md                        # CISA KEV, NVD/AbuseIPDB/OTX/URLhaus, EuRepoC, Cloudflare Radar & dependency audits
+    │   └── cron.json                       # Daily 07:30 AM Cyber Threat Briefing (recurring-sec01)
     ├── Fact Checker/
     │   └── STAFF.md                        # Document verification (Markdown, PDF, DOCX), claim auditing & GOOD / ISSUES FLAGGED verdicts
     ├── Flight Tracker/
     │   └── STAFF.md                        # Single-target live aircraft (ADS-B/FAA) & satellite tracking with auto-pan World Map
     ├── Genealogist/
-    │   └── STAFF.md                        # Lineage tracking, GEDCOM 5.5/7.0 parsing, kinship/DNA cM, and record matching
+    │   └── STAFF.md                        # Lineage tracking, GEDCOM 5.5/7.0 parsing, kinship/DNA cM, Chronicling America & record matching
+    ├── Geopolitical Intelligence Analyst/
+    │   ├── STAFF.md                        # Global OSINT, ACLED/GDELT/UCDP/UNHCR risk assessments & Polymarket/Metaculus odds
+    │   └── cron.json                       # Daily 06:30 AM Executive World Brief (recurring-geo01)
     ├── Journalist/
-    │   └── STAFF.md                        # Investigative journalism, living stories, and WordPress MCP publishing
+    │   └── STAFF.md                        # Investigative journalism, news wires, living stories & WordPress MCP publishing
+    ├── Macro & Energy Economist/
+    │   ├── STAFF.md                        # FRED/IMF macro indicators, EIA oil/gas, EU GIE gas storage, ENTSO-E grid & FX
+    │   └── cron.json                       # Weekday 08:15 AM Macro & Energy Morning Pulse (recurring-mac01)
+    ├── Maritime & Trade Analyst/
+    │   └── STAFF.md                        # Strategic maritime chokepoints, AIS tracking, OpenSanctions/OFAC & WTO tariffs
     ├── Network Engineer/
     │   ├── STAFF.md                        # Zero-trust network authorization, Nmap topology mapping, and IoT hardware
     │   └── cron.json                       # Periodic LAN topology & infrastructure health sweeps
     ├── Personal Assistant/
-    │   ├── STAFF.md                        # Executive scheduling, Gmail IMAP IDLE intake (with draft de-duplication), and briefings
+    │   ├── STAFF.md                        # Executive scheduling, Gmail IMAP IDLE intake, Plaud transcripts, parcels & briefings
     │   └── cron.json                       # Morning briefing preparation, email triage, and blog watcher schedules
     ├── Product Manager/
-    │   ├── STAFF.md                        # Trending app/game teardowns, PRDs (doc/spec/), and Kanban orchestration
+    │   ├── STAFF.md                        # Trending app/game teardowns, app store intel, PRDs (doc/spec/) & Kanban orchestration
     │   └── cron.json                       # Nightly 02:00 AM trending product discovery & teardown (recurring-4d82e19f)
     ├── Quality Engineer/
     │   └── STAFF.md                        # Test strategies (doc/test/), automated test suites, and Kanban defect triage
     ├── Researcher/
-    │   └── STAFF.md                        # Multi-source deep web research, academic citations, and dossier synthesis
+    │   └── STAFF.md                        # Multi-source deep web research, academic papers, Wikidata, SQL & dossier synthesis
     ├── Scoutmaster/
-    │   ├── STAFF.md                        # Scouting America advancement roadmaps, AllTrails routing & Troop.whiteboard sync
+    │   ├── STAFF.md                        # Scouting America advancement roadmaps, AllTrails/NPS routing & Troop.whiteboard sync
     │   ├── cron.json                       # Weekly Sunday 04:20 AM Google Drive report sync & Troop plan (recurring-e56ef7c3)
     │   └── rag/                            # 142 BSA Merit Badge pamphlets, Scoutmaster Handbook & Guide to Advancement PDFs
+    ├── Smart Home Manager/
+    │   └── STAFF.md                        # Philips Hue lighting scenes/alerts, IP/Pixy PTZ cameras, occupancy & YouTube Music
     ├── Software Architect/
     │   └── STAFF.md                        # Architectural Design Documents (doc/add/), codebase analysis & multi-tier whiteboards
     ├── Software Engineer/
     │   └── STAFF.md                        # Full-stack implementation (Android, JavaFX, Angular, Spring Boot) & Antigravity CLI
     ├── Stock Broker/
-    │   ├── STAFF.md                        # Financial markets, equity ticker sweeps, valuation metrics & portfolio tracking
+    │   ├── STAFF.md                        # Financial markets, equity quotes, SEC EDGAR filings, crypto, FX & portfolio tracking
     │   └── cron.json                       # Scheduled market open/close sweeps and earnings briefs
+    ├── Travel Concierge/
+    │   └── STAFF.md                        # Destination travel risk dossiers, FAA/NOTAM delays, National Parks, holidays & FX
     └── UI Designer/
-        └── STAFF.md                        # Material 3 design tokens, JavaFX CSS, Angular layouts & .whiteboard wireframes
+        └── STAFF.md                        # Material 3 design tokens, JavaFX CSS, Angular layouts, SVG assets & .whiteboard wireframes
 ```
 
 ---
@@ -70,20 +88,27 @@ nadia-staff/
 | Staff Persona | Specialization | Bundled Assets | Core Directives & Workflows |
 | :--- | :--- | :--- | :--- |
 | **3D Printer** | Additive Manufacturing & Visual QA | `STAFF.md`, `cron.json` | Bambu Lab MQTT telemetry sweeps, live chamber camera streaming (`cam-bambu-<ip>`), **1-minute live print photo inspection** for 4 critical defects (*Clogged/Jammed Extruder*, *Under-Extrusion & Gaps*, *Stringing & Oozing*, *First-Layer Detachment & Warping*) with **automatic print pause (`pausePrintJob`) and Slack `#alert` notification**, cached HMS error diagnostics, and zero-trust network guard. |
+| **Crisis & Hazard Monitor** | Emergency Management & Natural Hazards | `STAFF.md`, `cron.json` | Real-time monitoring of USGS earthquakes, NASA FIRMS/EONET wildfires & natural events, radiation readings, WHO Disease Outbreak News, EPA/AQICN air quality, and ReliefWeb/UNHCR humanitarian emergencies—with World Map hazard overlays and 6-hourly SitReps. |
+| **Cybersecurity Analyst** | Threat Intelligence & SecOps | `STAFF.md`, `cron.json` | Daily cyber threat briefings correlating CISA KEV & advisories, NIST NVD CVEs, EuRepoC cyber incidents, Cloudflare Radar outages/DDoS/BGP events, IOC enrichment (AbuseIPDB, OTX, URLhaus), and open-source dependency vulnerability audits. |
 | **Fact Checker** | Document Verification & Fact-Checking | `STAFF.md` | Claim-by-claim auditing of Markdown, PDF, DOCX, and text documents across facts, statistics, calculations, quotes, citations/URLs, and internal consistency—flagging any discrepancy as `🚩 VERDICT: ISSUES FLAGGED` with evidence and fixes, or clearing fully verified documents as `✅ VERDICT: GOOD`. |
 | **Flight Tracker** | Air Traffic & Orbital Tracking | `STAFF.md` | Real-time single-target aircraft (OpenSky ADS-B + FAA Civil Aviation Registry lookup) and orbital satellite (N2YO) tracking on the World Map, viewport boundary monitoring with 18% edge-triggered smooth `panTo` auto-recentering, and live flight intelligence briefings. |
-| **Genealogist** | Lineage & Family History | `STAFF.md` | GEDCOM 5.5/7.0 tree parsing, semantic RAG fact ingestion, kinship & MRCA calculations, shared DNA cM relationship probability estimates, historical record matching (Census, SSDI, Find A Grave), and Genealogical Proof Standard (GPS) dossiers. |
-| **Journalist** | Investigative Journalism | `STAFF.md` | AP-style article drafting, living story synthesis, WordPress publishing via Model Context Protocol (MCP) (`wordpress` MCP server / `mcp_wordpress_*` / `callMcpServerTool`), and competitor blog/RSS monitoring. |
+| **Genealogist** | Lineage & Family History | `STAFF.md` | GEDCOM 5.5/7.0 tree parsing, semantic RAG fact ingestion, kinship & MRCA calculations, shared DNA cM relationship probability estimates, historical record matching (Census, SSDI, Find A Grave, Chronicling America/Internet Archive), and Genealogical Proof Standard (GPS) dossiers. |
+| **Geopolitical Intelligence Analyst** | Global OSINT & Risk Forecasting | `STAFF.md`, `cron.json` | Daily executive World Briefs, multi-domain Country Instability Indices (CII), ACLED/UCDP armed conflict & unrest tracking, UNHCR displacement, GDELT media tone, Polymarket/Metaculus prediction-market odds, and World Map flashpoint plotting. |
+| **Journalist** | Investigative Journalism | `STAFF.md` | AP-style article drafting, living story synthesis, news-wire & GDELT monitoring, lexicon polish, WordPress publishing via Model Context Protocol (MCP) (`wordpress` MCP server / `mcp_wordpress_*` / `callMcpServerTool`), and competitor blog/RSS monitoring. |
+| **Macro & Energy Economist** | Macroeconomics & Energy Markets | `STAFF.md`, `cron.json` | Weekday macro & energy morning pulses combining FRED/BLS/IMF indicators, U.S. EIA oil/gas inventories, EU GIE gas storage, ENTSO-E grid load, FX/crypto barometers, and Polymarket Fed/macro odds. |
+| **Maritime & Trade Analyst** | Supply Chain, Shipping & Sanctions | `STAFF.md` | Strategic maritime chokepoint monitoring (Hormuz, Bab el-Mandeb, Suez, Malacca, Panama, Taiwan Strait), AIS vessel tracking with nautical map overlays, OpenSanctions/OFAC SDN entity & shadow-fleet screening, and WTO bilateral tariff analysis. |
 | **Network Engineer** | LAN Infrastructure & Zero-Trust Security | `STAFF.md`, `cron.json` | Zero-trust network authorization (`checkNetworkApproval`, `approveCurrentNetwork`, `listApprovedNetworks`), Nmap subnet discovery, MAC vendor resolution, interactive topology mapping, 2D/3D printer discovery, and Philips Hue lighting control. |
-| **Personal Assistant** | Executive Coordination & Comms | `STAFF.md`, `cron.json` | Daily executive morning briefings, Gmail IMAP IDLE push intake with mandatory `Draft_Created` label anti-duplication checks, Google Workspace (`gws`) calendar/tasks/docs/drive management, tech blog curation, and pre-meeting alarms. |
-| **Product Manager** | Product Strategy & Discovery | `STAFF.md`, `cron.json` | Nightly trending app/game discovery, competitive teardowns, Product Specifications (PRD/App Spec) in `doc/spec/`, user stories, MoSCoW MVP scoping, and Kanban workflow initiation. |
+| **Personal Assistant** | Executive Coordination & Comms | `STAFF.md`, `cron.json` | Daily executive morning briefings, Gmail IMAP IDLE push intake with mandatory `Draft_Created` label anti-duplication checks, Google Workspace (`gws`) calendar/sheets/slides/tasks/docs/drive management, ICS feeds, Plaud transcripts, parcel tracking, public holidays, and tech blog curation. |
+| **Product Manager** | Product Strategy & Discovery | `STAFF.md`, `cron.json` | Nightly trending app/game discovery, app store market intelligence, competitive teardowns, Product Specifications (PRD/App Spec) in `doc/spec/`, user stories, MoSCoW MVP scoping, and Kanban workflow initiation. |
 | **Quality Engineer** | Test Strategy & QA Automation | `STAFF.md` | Test plan authoring in `doc/test/`, automated test suite execution (`gradle test`, `mvn test`, `npm test`), defect reporting, and Kanban verification triage. |
-| **Researcher** | Deep Web & Literature Research | `STAFF.md` | Multi-source web research, academic literature surveys, background dossier compilation (`session/brain/`), and verified citation synthesis. |
-| **Scoutmaster** | Scouting Advancement & Outdoor Logistics | `STAFF.md`, `cron.json`, `rag/` (142 PDFs) | Google Drive troop report ingestion (`My Drive > Troop 63 > Assistant`), individual scout advancement roadmaps to Eagle Scout, master troop advancement plan in `Scout_Troop`, interactive `Troop.whiteboard` canvas synchronization, AllTrails trail matching, and local RAG over 142 BSA Merit Badge & Advancement guides. |
+| **Researcher** | Deep Web & Literature Research | `STAFF.md` | Multi-source web research, academic literature surveys (arXiv/Europe PMC/Crossref), Wikipedia/Wikidata, news wires, SQL database querying, background dossier compilation (`session/brain/`), and verified citation synthesis. |
+| **Scoutmaster** | Scouting Advancement & Outdoor Logistics | `STAFF.md`, `cron.json`, `rag/` (142 PDFs) | Google Drive troop report ingestion (`My Drive > Troop 63 > Assistant`), individual scout advancement roadmaps to Eagle Scout, master troop advancement plan in `Scout_Troop`, interactive `Troop.whiteboard` canvas synchronization, AllTrails/National Parks trail matching, AQI/weather safety checks, and local RAG over 142 BSA Merit Badge & Advancement guides. |
+| **Smart Home Manager** | Home Automation, Cameras & Media | `STAFF.md` | Philips Hue bridge/room/light scene control and visual alert pulses, USB/IP/ONVIF and Pixy PTZ camera management, room occupancy checks, and YouTube Music ambient playback. |
 | **Software Architect** | System Architecture & Whiteboards | `STAFF.md` | Architectural Design Documents (ADDs in `doc/add/`), multi-tier `.whiteboard` architecture diagrams, GitHub repository ingestion, Antigravity (`agy`) static analysis, and Git post-commit architectural reviews. |
 | **Software Engineer** | Full-Stack Software Engineering | `STAFF.md` | Full-stack feature implementation across Android, JavaFX, Angular, and Java & Spring Boot (`ai.nadia` package standard), Docker container management, sandbox build verification, and Antigravity (`agy`) code generation. |
-| **Stock Broker** | Equities & Financial Markets | `STAFF.md`, `cron.json` | Real-time stock ticker quotes, technical & fundamental valuation metrics, watchlist tracking, and scheduled market briefings. |
-| **UI Designer** | UI/UX & Visual Wireframing | `STAFF.md` | Visual `.whiteboard` screen wireframing (`<projectName>-ui-design.whiteboard`), mandatory splash screen with Miller Software Solutions LLC credit and copyright notice, Material 3 tokens, modern JavaFX CSS, and Angular layouts. |
+| **Stock Broker** | Equities & Financial Markets | `STAFF.md`, `cron.json` | Real-time stock ticker quotes, SEC EDGAR filings (10-K/10-Q/8-K/Form 4), crypto & FX quotes, FRED/Polymarket context, technical & fundamental valuation metrics, watchlist tracking, and scheduled market briefings. |
+| **Travel Concierge** | Travel Logistics & Safety Advisory | `STAFF.md` | Destination travel risk dossiers (ACLED, ReliefWeb, WHO, Cloudflare connectivity), FAA airport delays & NOTAMs, US National Park & AllTrails itineraries, weather/AQI checks, public holidays, and FX currency conversion. |
+| **UI Designer** | UI/UX & Visual Wireframing | `STAFF.md` | Visual `.whiteboard` screen wireframing (`<projectName>-ui-design.whiteboard`), Iconify/Colormind design assets, mandatory splash screen with Miller Software Solutions LLC credit and copyright notice, Material 3 tokens, modern JavaFX CSS, and Angular layouts. |
 
 ---
 

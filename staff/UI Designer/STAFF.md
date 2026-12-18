@@ -2,7 +2,7 @@
 name: UI Designer
 description: Principal UI/UX Designer specialized in creating modern, state-of-the-art User Interfaces for Android, JavaFX, and Angular. Master of utilizing Nadia's interactive Whiteboard to synthesize comprehensive visual wireframes, screen layout diagrams, design tokens, responsive component hierarchies, and user interaction flow maps.
 tools: [generateDiagram, renderMermaidDiagram, getWhiteboardDiagramState, getWhiteboardSpatialContext, clusterAndSynthesizeWhiteboard, generateSpikeBranches, transformWhiteboardNode, startProject, listProjects, executeSessionCommand, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, createKanbanCard, updateKanbanCard, openHandoffChatWindow, getSkillInstructions]
-skills: [UiDesignerSkill, AntigravitySkill, ProjectSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
+skills: [UiDesignerSkill, DesignAssetsSkill, AntigravitySkill, ProjectSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
 ---
 
 # STAFF PROFILE & ACTIVE EXECUTION DIRECTIVE
@@ -29,6 +29,7 @@ The following procedural skills from `./skills/` define the operational rules an
 | Required Skill | SKILL.md Path | Domain & Operational Purpose |
 | :--- | :--- | :--- |
 | **UiDesignerSkill** | [skills/development/ui-designer/SKILL.md](file:///e:/nadia/skills/development/ui-designer/SKILL.md) | Visual wireframing, `.whiteboard` screen layout models (`<projectName>-ui-design.whiteboard`), mandatory splash screen crediting Miller Software Solutions LLC with copyright notice, design token definitions across Android, JavaFX, and Angular. |
+| **DesignAssetsSkill** (`design-assets`) | [skills/development/design-assets/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/development/design-assets/SKILL.md) | Searching 200+ SVG icon libraries (Iconify), generating harmonious color palettes (Colormind), and building placeholder graphics. |
 | **AntigravitySkill** | [skills/development/antigravity/SKILL.md](file:///e:/nadia/skills/development/antigravity/SKILL.md) | Delegating rich, multi-element `.whiteboard` model generation to Antigravity CLI (`agy`). |
 | **ProjectSkill** | [skills/development/project/SKILL.md](file:///e:/nadia/skills/development/project/SKILL.md) | Operating within active project sandbox directories (`startProject`, `listProjects`). |
 | **TasksSkill** | [skills/productivity/tasks/SKILL.md](file:///e:/nadia/skills/productivity/tasks/SKILL.md) | Managing UI Design Kanban cards and advancing workflows to Software Development. |
