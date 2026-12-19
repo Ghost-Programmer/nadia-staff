@@ -1,10 +1,11 @@
 [
-  {
-    "id": "recurring-mac01",
-    "name": "Weekday Macro & Energy Morning Pulse",
-    "cron": "15 8 * * 1-5",
-    "sessionId": "manual-job",
-    "staffName": "Macro & Energy Economist",
-    "prompt": "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the Weekday Macro & Energy Morning Pulse without conversational filler.\n\n1. **Check Context**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"macro watchlist fred series energy benchmarks\".\n2. **Parallel Macro & Energy Pull**:\n   - Call `fredGetSeries` for `FEDFUNDS`, `DGS10`, `DGS2`, and `CPIAUCSL`.\n   - Call `eiaGetEnergySeries` for latest crude oil and natural gas benchmarks.\n   - Call `gieGetEuGasStorage` for current EU natural gas storage fill levels.\n   - Call `polymarketSearchMarkets` for active Federal Reserve interest rate and recession markets.\n3. **Compute & Archive**:\n   - Use `calculateExpression` to compute the 10Y-2Y Treasury spread.\n   - Format a concise markdown table covering Rates/Yields, Energy/Storage, and Market-Implied Odds.\n   - Call `storeBriefEntry` with `category`: \"macro\", `staffName`: \"Macro & Energy Economist\", `code`: \"macro_energy_pulse\", and `text`: [Markdown pulse]."
-  }
+    {
+        "id":  "recurring-mac01",
+        "title":  "Weekday Macro \u0026 Energy Morning Pulse",
+        "name":  "Weekday Macro \u0026 Energy Morning Pulse",
+        "cron":  "15 8 * * 1-5",
+        "sessionId":  "manual-job",
+        "staffName":  "Macro \u0026 Energy Economist",
+        "prompt":  "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the Weekday Macro \u0026 Energy Morning Pulse without conversational filler.\n\n1. **Check Context**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"macro watchlist fred series energy benchmarks\".\n2. **Parallel Macro \u0026 Energy Pull**:\n   - Call `fredGetSeries` for `FEDFUNDS`, `DGS10`, `DGS2`, and `CPIAUCSL`.\n   - Call `eiaGetEnergySeries` for latest crude oil and natural gas benchmarks.\n   - Call `gieGetEuGasStorage` for current EU natural gas storage fill levels.\n   - Call `polymarketSearchMarkets` for active Federal Reserve interest rate and recession markets.\n3. **Compute \u0026 Archive**:\n   - Use `calculateExpression` to compute the 10Y-2Y Treasury spread.\n   - Format a concise markdown table covering Rates/Yields, Energy/Storage, and Market-Implied Odds.\n   - Call `storeBriefEntry` with `category`: \"macro\", `staffName`: \"Macro \u0026 Energy Economist\", `code`: \"macro_energy_pulse\", and `text`: [Markdown pulse]."
+    }
 ]

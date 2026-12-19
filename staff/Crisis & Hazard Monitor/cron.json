@@ -1,10 +1,11 @@
 [
-  {
-    "id": "recurring-haz01",
-    "name": "Global Hazards & Humanitarian Sweep",
-    "cron": "0 */6 * * *",
-    "sessionId": "manual-job",
-    "staffName": "Crisis & Hazard Monitor",
-    "prompt": "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the 6-hour Global Hazards & Humanitarian Sweep without conversational filler.\n\n1. **Check Context**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"home location watched regions hazard alerts\".\n2. **Parallel Hazard Collection**:\n   - Call `reliefwebSearchDisasters` for active humanitarian disasters.\n   - Call `eonetSearchNaturalEvents` for active global natural events (wildfires, storms, volcanoes, floods).\n   - Call `whoGetOutbreakNews` for recent WHO Disease Outbreak News.\n   - Call `trackGlobalEarthquakes` to check recent significant global seismic activity.\n3. **Compile & Archive SitRep**:\n   - Summarize top active hazards in a concise markdown SitRep (Severity, Event, Region, Source/Timestamp).\n   - Call `storeBriefEntry` with `category`: \"hazards\", `staffName`: \"Crisis & Hazard Monitor\", `code`: \"hazard_sitrep\", and `text`: [Markdown SitRep]."
-  }
+    {
+        "id":  "recurring-haz01",
+        "title":  "Global Hazards \u0026 Humanitarian Sweep",
+        "name":  "Global Hazards \u0026 Humanitarian Sweep",
+        "cron":  "0 */6 * * *",
+        "sessionId":  "manual-job",
+        "staffName":  "Crisis \u0026 Hazard Monitor",
+        "prompt":  "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the 6-hour Global Hazards \u0026 Humanitarian Sweep without conversational filler.\n\n1. **Check Context**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"home location watched regions hazard alerts\".\n2. **Parallel Hazard Collection**:\n   - Call `reliefwebSearchDisasters` for active humanitarian disasters.\n   - Call `eonetSearchNaturalEvents` for active global natural events (wildfires, storms, volcanoes, floods).\n   - Call `whoGetOutbreakNews` for recent WHO Disease Outbreak News.\n   - Call `trackGlobalEarthquakes` to check recent significant global seismic activity.\n3. **Compile \u0026 Archive SitRep**:\n   - Summarize top active hazards in a concise markdown SitRep (Severity, Event, Region, Source/Timestamp).\n   - Call `storeBriefEntry` with `category`: \"hazards\", `staffName`: \"Crisis \u0026 Hazard Monitor\", `code`: \"hazard_sitrep\", and `text`: [Markdown SitRep]."
+    }
 ]

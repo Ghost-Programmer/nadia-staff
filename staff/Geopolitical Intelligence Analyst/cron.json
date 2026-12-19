@@ -1,10 +1,11 @@
 [
-  {
-    "id": "recurring-geo01",
-    "name": "Daily Executive World Brief",
-    "cron": "30 6 * * *",
-    "sessionId": "manual-job",
-    "staffName": "Geopolitical Intelligence Analyst",
-    "prompt": "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the Daily Executive World Brief without conversational filler.\n\n1. **Check Watchlist & Time**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"watched countries geopolitical watchlist intelligence regions\".\n2. **Parallel Global Telemetry Sweep**:\n   - Call `gdeltSearchArticles` for major global geopolitical developments over the past 24 hours.\n   - Call `acledSearchEvents` (limit 25) for recent high-severity battles or political violence events (prioritizing any user-watched countries).\n   - Call `polymarketSearchMarkets` for top active geopolitical/macro prediction markets.\n3. **Compile & Archive World Brief**:\n   - Format a concise BLUF markdown digest with sections: *Executive Summary*, *Active Conflict & Unrest Hotspots*, *Global Media Signals*, and *Prediction Market Movers*.\n   - Call `storeBriefEntry` with `category`: \"intelligence\", `staffName`: \"Geopolitical Intelligence Analyst\", `code`: \"world_brief_digest\", and `text`: [Markdown digest]."
-  }
+    {
+        "id":  "recurring-geo01",
+        "title":  "Daily Executive World Brief",
+        "name":  "Daily Executive World Brief",
+        "cron":  "30 6 * * *",
+        "sessionId":  "manual-job",
+        "staffName":  "Geopolitical Intelligence Analyst",
+        "prompt":  "## Immediate Execution Plan\n\nYou must **IMMEDIATELY** execute the Daily Executive World Brief without conversational filler.\n\n1. **Check Watchlist \u0026 Time**:\n   - Call `getCurrentDateTime` and `searchMemory` for query: \"watched countries geopolitical watchlist intelligence regions\".\n2. **Parallel Global Telemetry Sweep**:\n   - Call `gdeltSearchArticles` for major global geopolitical developments over the past 24 hours.\n   - Call `acledSearchEvents` (limit 25) for recent high-severity battles or political violence events (prioritizing any user-watched countries).\n   - Call `polymarketSearchMarkets` for top active geopolitical/macro prediction markets.\n3. **Compile \u0026 Archive World Brief**:\n   - Format a concise BLUF markdown digest with sections: *Executive Summary*, *Active Conflict \u0026 Unrest Hotspots*, *Global Media Signals*, and *Prediction Market Movers*.\n   - Call `storeBriefEntry` with `category`: \"intelligence\", `staffName`: \"Geopolitical Intelligence Analyst\", `code`: \"world_brief_digest\", and `text`: [Markdown digest]."
+    }
 ]
