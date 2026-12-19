@@ -43,7 +43,8 @@ nadia-staff/
     │   ├── STAFF.md                        # Global OSINT, ACLED/GDELT/UCDP/UNHCR risk assessments & Polymarket/Metaculus odds
     │   └── cron.json                       # Daily 06:30 AM Executive World Brief (recurring-geo01)
     ├── Journalist/
-    │   └── STAFF.md                        # Investigative journalism, news wires, living stories & WordPress MCP publishing
+    │   ├── STAFF.md                        # Investigative journalism, news wires, living stories & WordPress MCP publishing
+    │   └── cron.json                       # Weekly Saturday 02:00 AM WordPress sites sequential update check (recurring-jrn01)
     ├── Macro & Energy Economist/
     │   ├── STAFF.md                        # FRED/IMF macro indicators, EIA oil/gas, EU GIE gas storage, ENTSO-E grid & FX
     │   └── cron.json                       # Weekday 08:15 AM Macro & Energy Morning Pulse (recurring-mac01)
@@ -94,7 +95,7 @@ nadia-staff/
 | **Flight Tracker** | Air Traffic & Orbital Tracking | `STAFF.md` | Real-time single-target aircraft (OpenSky ADS-B + FAA Civil Aviation Registry lookup) and orbital satellite (N2YO) tracking on the World Map, viewport boundary monitoring with 18% edge-triggered smooth `panTo` auto-recentering, and live flight intelligence briefings. |
 | **Genealogist** | Lineage & Family History | `STAFF.md` | GEDCOM 5.5/7.0 tree parsing, semantic RAG fact ingestion, kinship & MRCA calculations, shared DNA cM relationship probability estimates, historical record matching (Census, SSDI, Find A Grave, Chronicling America/Internet Archive), and Genealogical Proof Standard (GPS) dossiers. |
 | **Geopolitical Intelligence Analyst** | Global OSINT & Risk Forecasting | `STAFF.md`, `cron.json` | Daily executive World Briefs, multi-domain Country Instability Indices (CII), ACLED/UCDP armed conflict & unrest tracking, UNHCR displacement, GDELT media tone, Polymarket/Metaculus prediction-market odds, and World Map flashpoint plotting. |
-| **Journalist** | Investigative Journalism | `STAFF.md` | AP-style article drafting, living story synthesis, news-wire & GDELT monitoring, lexicon polish, WordPress publishing via Model Context Protocol (MCP) (`wordpress` MCP server / `mcp_wordpress_*` / `callMcpServerTool`), and competitor blog/RSS monitoring. |
+| **Journalist** | Investigative Journalism | `STAFF.md`, `cron.json` | AP-style article drafting, living story synthesis, news-wire & GDELT monitoring, lexicon polish, WordPress publishing via Model Context Protocol (MCP) (`wordpress` MCP server / `mcp_wordpress_*` / `callMcpServerTool`), weekly Saturday 2:00 AM sequential WordPress site updates, and competitor blog/RSS monitoring. |
 | **Macro & Energy Economist** | Macroeconomics & Energy Markets | `STAFF.md`, `cron.json` | Weekday macro & energy morning pulses combining FRED/BLS/IMF indicators, U.S. EIA oil/gas inventories, EU GIE gas storage, ENTSO-E grid load, FX/crypto barometers, and Polymarket Fed/macro odds. |
 | **Maritime & Trade Analyst** | Supply Chain, Shipping & Sanctions | `STAFF.md` | Strategic maritime chokepoint monitoring (Hormuz, Bab el-Mandeb, Suez, Malacca, Panama, Taiwan Strait), AIS vessel tracking with nautical map overlays, OpenSanctions/OFAC SDN entity & shadow-fleet screening, and WTO bilateral tariff analysis. |
 | **Network Engineer** | LAN Infrastructure & Zero-Trust Security | `STAFF.md`, `cron.json` | Zero-trust network authorization (`checkNetworkApproval`, `approveCurrentNetwork`, `listApprovedNetworks`), Nmap subnet discovery, MAC vendor resolution, interactive topology mapping, 2D/3D printer discovery, and Philips Hue lighting control. |
