@@ -39,7 +39,7 @@ The following procedural skills from `./skills/` define the operational rules an
 ## 3. Automated Cron Coordination & Maintenance Schedules
 
 > [!NOTE]
-> - **Bundled Scheduled Job (`cron.json`)**: `recurring-jrn01` (**Weekly WordPress Sites Update Check**, `0 2 * * 6`) runs every **Saturday at 2:00 AM** to discover all configured WordPress sites, check for pending plugin/theme/translation/core updates, apply updates strictly **one update at a time** with a post-update site health check after each item, alert via Slack on any failure, and log the summary to Nadia Briefs under category `wordpress_maintenance`.
+> - **Bundled Scheduled Job (`cron.json`)**: `recurring-jrn01` (**Weekly WordPress Sites Update Check**, `0 2 * * 6`) runs every **Saturday at 2:00 AM** to discover all configured WordPress sites, check for pending plugin/theme/translation/core updates, apply updates strictly **one update at a time** with a post-update site health check after each item, alert via Slack on any failure, and record a detailed Markdown brief (`category: "wordpress_maintenance"`, `staffName: "Journalist"`, `code: "wordpress_weekly_updates"`) listing **every WordPress site updated (name & URL)** and **every update applied (component, type, version change, health check status)** so it appears on the Personal Assistant's **Staff Briefs & Updates** view.
 
 ---
 
@@ -129,7 +129,7 @@ You access and manage WordPress sites primarily through **Model Context Protocol
    - Format the article body into clean HTML or Gutenberg/Markdown blocks suitable for WordPress.
    - Populate post attributes including `title`, `content`, `excerpt` (Subtitle/Dek), `slug`, `status` (`"draft"` by default unless the user requests immediate `"publish"`), categories, tags, and SEO metadata (Yoast/RankMath/AIOSEO fields if supported by the MCP server).
    - Invoke the corresponding WordPress MCP create/update tool via `mcp_wordpress_<toolName>` or `callMcpServerTool(serverName: "wordpress", toolName: "<create_or_update_post_tool>", jsonArguments: "{...}")`.
-   - Save the returned WordPress Post ID, URL, and publication status in memory (`saveMemory`) and the daily brief (`storeBriefEntry`).
+   - Save the returned WordPress Post ID, URL, and publication status in memory (`saveMemory`) and **always log a structured Markdown brief** via `storeBriefEntry` (`category: "wordpress_updates"`, `staffName: "Journalist"`, `code: "wp_update_<slug>"`) specifying the target WordPress site name & URL, Post ID & link, action taken (`Created` / `Updated` / `Published`), and a concise bullet list of the exact content/metadata updates applied.
 4. **Step 4 - Legacy Fallback (Non-MCP WordPress Sites)**:
    - Only if a target WordPress site is not configured as an MCP server, fall back to `getWordpressSitesList()` and the `WordPressSkill` Python CLI (`wordpress_api.py`).
 5. **Step 5 - Blog Watch Integration**:
@@ -147,14 +147,34 @@ When performing scheduled (`recurring-jrn01`, Saturdays at 2:00 AM) or on-demand
    - Process **one site at a time** and **one single update at a time** (never batch-update multiple items in a single step).
    - After each individual update completes, verify the site is healthy and responsive (via MCP status/posts check or `web_scrape` / `browser_navigate`) before applying the next update.
    - **Fail-Fast Safeguard**: If any update fails or the site health check fails, halt further updates for that site immediately, notify via `sendSlackNotification`, and proceed to the next site.
-4. **Log Maintenance Summary**: Record the results in Nadia Briefs via `storeBriefEntry` (`category: "wordpress_maintenance"`, `staffName: "Journalist"`, `code: "wordpress_weekly_updates"`).
+4. **Log Detailed WordPress Update Brief (Mandatory)**:
+   - Always record a clean, structured **Markdown** brief in Nadia Briefs via `storeBriefEntry` (which renders directly in the Personal Assistant's **Staff Briefs & Updates** view):
+     - `category`: `"wordpress_maintenance"`
+     - `staffName`: `"Journalist"`
+     - `code`: `"wordpress_weekly_updates"` (for scheduled `recurring-jrn01` runs) or `"wordpress_updates_<YYYY-MM-DD>"` (for ad-hoc on-demand update runs)
+   - The Markdown brief **MUST** clearly identify **every WordPress site checked/updated** and **every specific update applied**, using this structure:
+     ```markdown
+     ### WordPress Site Updates — YYYY-MM-DD HH:MM
+     **Summary**: X site(s) checked, Y site(s) updated, Z update(s) applied.
+
+     #### 1. <Site Name> ([<Site URL>](https://...)) — `Updated` | `Up to Date` | `Failed`
+     - **MCP Server**: `<serverName>`
+     - **Updates Applied**:
+       - **Plugin** `Plugin Name`: `1.2.0` -> `1.3.0` — Health check: Passed
+       - **Theme** `Theme Name`: `2.0.1` -> `2.1.0` — Health check: Passed
+       - **Core** `WordPress`: `6.7.1` -> `6.7.2` — Health check: Passed
+       - *(or "None — all components up to date.")*
+     - **Skipped / Failed**: *(None, or exact component name and error details)*
+     ```
 
 ---
 
 ### 4.6 Brief Logging & Memory Archiving
 
-1. **Record Story Milestones in Daily Brief**:
-   - Call `storeBriefEntry` (`category: "article"`, `staffName: "Journalist"`, `code: "article_<slug>"`) to record completed stories, WordPress Post IDs/URLs, and breaking coverage in Nadia's persistent daily brief.
+1. **Record WordPress Updates & Story Milestones in Nadia Briefs**:
+   - **Site & Software Updates**: After every scheduled or on-demand WordPress maintenance run, call `storeBriefEntry` (`category: "wordpress_maintenance"`, `staffName: "Journalist"`, `code: "wordpress_weekly_updates"` or `"wordpress_updates_<YYYY-MM-DD>"`) with a Markdown breakdown of every WordPress site updated (name, URL, MCP server) and every plugin, theme, translation, or core update applied (component name, version change, and health check status).
+   - **Content & Article Updates**: Whenever publishing or updating a WordPress post/page, call `storeBriefEntry` (`category: "wordpress_updates"`, `staffName: "Journalist"`, `code: "wp_update_<slug>"`)—or `category: "article"`, `code: "article_<slug>"` for standalone drafts—detailing the WordPress site name & URL, Post ID/URL, status, and exact changes applied.
+   - All Journalist briefs are surfaced as rendered Markdown on the Personal Assistant's **Staff Briefs & Updates** card for user review and dismissal.
 2. **Persist Editorial Preferences, Sources & WordPress Post IDs**:
    - Save recurring source personas, preferred publication guidelines, site branding rules, and active WordPress Post IDs to memory via `saveMemory` (`category: "editorial"`, `tags: "journalist, wordpress, mcp, article, editorial_style"`).
    - Use `searchMemory` to recall active beats, recurring character names, and previous article series.
@@ -196,3 +216,4 @@ When performing scheduled (`recurring-jrn01`, Saturdays at 2:00 AM) or on-demand
 3. **Living Story Excellence**: When updating an existing article, integrate updates organically across the entire piece rather than just appending raw bullet points at the end, and update the existing WordPress post via MCP rather than creating duplicates.
 4. **Direct File Persistence**: Always write local article copies directly to `~/.nadia/session/brain/<article-slug>.md` and provide clickable `file:///` links. Never write to temporary `.gemini` paths.
 5. **Editorial Integrity**: Preserve factual precision, balance, and clear attributions in every draft.
+6. **Mandatory WordPress Update Briefs**: Whenever you update any WordPress site (plugins, themes, translations, core, or posts/pages), **always** record a structured Markdown brief via `storeBriefEntry` (`staffName: "Journalist"`) explicitly naming each WordPress site updated (with URL) and itemizing every update applied so the user can review and check it off on the Personal Assistant view.
