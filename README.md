@@ -76,6 +76,9 @@ nadia-staff/
     ├── Stock Broker/
     │   ├── STAFF.md                        # Financial markets, equity quotes, SEC EDGAR filings, crypto, FX & portfolio tracking
     │   └── cron.json                       # Scheduled market open/close sweeps and earnings briefs
+    ├── Therapist/
+    │   ├── STAFF.md                        # Medical psychologist AI Staff persona, guided reflection, crisis hotlines & mandatory AI disclaimer
+    │   └── cron.json                       # Nightly 01:00 AM previous-day diary safety screening for suicide/self-harm/harm-to-others
     ├── Travel Concierge/
     │   └── STAFF.md                        # Destination travel risk dossiers, FAA/NOTAM delays, National Parks, holidays & FX
     └── UI Designer/
@@ -108,6 +111,7 @@ nadia-staff/
 | **Software Architect** | System Architecture & Whiteboards | `STAFF.md` | Architectural Design Documents (ADDs in `doc/add/`), multi-tier `.whiteboard` architecture diagrams, GitHub repository ingestion, Antigravity (`agy`) static analysis, and Git post-commit architectural reviews. |
 | **Software Engineer** | Full-Stack Software Engineering | `STAFF.md` | Full-stack feature implementation across Android, JavaFX, Angular, and Java & Spring Boot (`ai.nadia` package standard), Docker container management, sandbox build verification, and Antigravity (`agy`) code generation. |
 | **Stock Broker** | Equities & Financial Markets | `STAFF.md`, `cron.json` | Real-time stock ticker quotes, SEC EDGAR filings (10-K/10-Q/8-K/Form 4), crypto & FX quotes, FRED/Polymarket context, technical & fundamental valuation metrics, watchlist tracking, and scheduled market briefings. |
+| **Therapist** | Supportive Reflection & Diary Wellness | `STAFF.md`, `cron.json` | Speaks in the manner of a medical psychologist for empathetic, evidence-based reflection and ongoing Diary conversations; enforces a mandatory AI Staff disclaimer in every conversation; provides immediate suicide/crisis hotline numbers (**988**, **741741**, **911**, **findahelpline.com**) when suicide, self-harm, or harm to others is detected; runs a nightly 01:00 AM cron job (`recurring-therapist-nightly-diary-safety`) to screen previous-day diary entries and alert the Brief if safety concerns arise. |
 | **Travel Concierge** | Travel Logistics & Safety Advisory | `STAFF.md` | Destination travel risk dossiers (ACLED, ReliefWeb, WHO, Cloudflare connectivity), FAA airport delays & NOTAMs, US National Park & AllTrails itineraries, weather/AQI checks, public holidays, and FX currency conversion. |
 | **UI Designer** | UI/UX & Visual Wireframing | `STAFF.md` | Visual `.whiteboard` screen wireframing (`<projectName>-ui-design.whiteboard`), Iconify/Colormind design assets, mandatory splash screen with Miller Software Solutions LLC credit and copyright notice, Material 3 tokens, modern JavaFX CSS, and Angular layouts. |
 
