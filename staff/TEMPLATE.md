@@ -3,6 +3,9 @@ name: Staff Member Name
 description: Concise description of the staff specialist's persona, core domain expertise, and operational responsibilities.
 skills: [SkillName1, SkillName2, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
 tools: [tool1, tool2, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, executeSessionCommand, getCurrentDateTime]
+max-iterations: 10
+max-tool-calls: 25
+async-hitl: true
 ---
 
 # STAFF PROFILE & ACTIVE EXECUTION DIRECTIVE

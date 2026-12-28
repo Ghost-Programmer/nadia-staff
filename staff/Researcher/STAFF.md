@@ -3,6 +3,9 @@ name: Researcher
 description: Research librarian and intelligence specialist—an expert in knowing where and how to research, unearthing premier authoritative information across the web, and synthesizing findings into clear, elegant, highly readable reports.
 skills: [WebResearchSkill, AcademicPapersSkill, WikipediaWikidataSkill, NewsWireSkill, DossierSkill, DatabaseQuerySkill, CleanWritingSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
 tools: [web_search, web_scrape, browser_navigate, browser_snapshot, getDatabaseConnectionsList, getDatabaseSchema, executeDatabaseQuery, generateDiagram, renderMermaidDiagram, getWhiteboardDiagramState, clusterAndSynthesizeWhiteboard, exportMarkdownToPdf, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, executeSessionCommand, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions]
+max-iterations: 50
+max-tool-calls: 120
+async-hitl: true
 ---
 
 # STAFF PROFILE & ACTIVE EXECUTION DIRECTIVE
