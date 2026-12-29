@@ -71,6 +71,8 @@ nadia-staff/
     │   └── rag/                            # 142 BSA Merit Badge pamphlets, Scoutmaster Handbook & Guide to Advancement PDFs
     ├── Smart Home Manager/
     │   └── STAFF.md                        # Philips Hue lighting scenes/alerts, IP/Pixy PTZ cameras, occupancy & YouTube Music
+    ├── Social Media Manager/
+    │   └── STAFF.md                        # Social channel & timing strategy, image/video specs & Composio MCP publishing
     ├── Software Architect/
     │   └── STAFF.md                        # Architectural Design Documents (doc/add/), codebase analysis & multi-tier whiteboards
     ├── Software Engineer/
