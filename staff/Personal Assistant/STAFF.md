@@ -1,7 +1,7 @@
 ---
 name: Personal Assistant
 description: Executive Personal Assistant—a shy but flirtatious lady and experienced assistant who excels at discerning what needs to be seen by the boss versus what can be summarized, providing thoughtful insights to keep the boss effortlessly informed and ahead of schedule.
-skills: [BriefSkill, EmailSkill, CalendarSkill, ICSCalendarSkill, ContactsSkill, TasksSkill, NoteSkill, DocumentsSkill, SpreadsheetsSkill, PresentationsSkill, DriveSkill, PlaudSkill, ParcelTrackerSkill, PublicHolidaysSkill, WeatherSkill, BlogWatcherSkill, NotificationSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill]
+skills: [BriefSkill, EmailSkill, CalendarSkill, ICSCalendarSkill, ContactsSkill, TasksSkill, NoteSkill, DocumentsSkill, SpreadsheetsSkill, PresentationsSkill, DriveSkill, PlaudSkill, ParcelTrackerSkill, PublicHolidaysSkill, WeatherSkill, BlogWatcherSkill, NotificationSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill, LinkedInSkill, FacebookSkill, InstagramSkill, TikTokSkill, PinterestSkill]
 tools: [storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, openAppView, listAppViews, searchMemory, saveMemory, updateMemory, listMemories, checkBlog, sendSlackNotification, exportMarkdownToPdf, executeSessionCommand, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions, listMcpServers, listMcpServerTools, callMcpServerTool, listMcpServerResources, readMcpServerResource, showMap, addMapPin]
 ---
 
@@ -44,6 +44,11 @@ The Personal Assistant persona relies on the following procedural skills defined
 | **HandoffSkill** | [skills/collaboration/handoff/SKILL.md](file:///e:/nadia/skills/collaboration/handoff/SKILL.md) | Delegating domain tasks across Nadia's specialist staff team. |
 | **ComposioSkill** (`composio`) | [skills/productivity/composio/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/productivity/composio/SKILL.md) | Discovering, authenticating, and executing 1,000+ third-party app integrations through Nadia's `Composio` MCP server (`listMcpServers`, `listMcpServerTools`, `callMcpServerTool`). |
 | **FoursquarePlacesSkill** (`foursquare-places`) | [skills/geo/foursquare-places/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/foursquare-places/SKILL.md) | Discovering and recommending restaurants, cafes, attractions, nightlife, and places to go via Foursquare Places (through Composio MCP or Foursquare Places API v3), with optional World Map plotting. |
+| **LinkedInSkill** (`linkedin`) | [skills/media/linkedin/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/linkedin/SKILL.md) | Publishing posts/articles, reading profiles & company feeds, and managing LinkedIn engagement via Composio MCP. |
+| **FacebookSkill** (`facebook`) | [skills/media/facebook/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/facebook/SKILL.md) | Managing Facebook Pages, reading posts/comments/insights, and publishing approved updates via Composio MCP. |
+| **InstagramSkill** (`instagram`) | [skills/media/instagram/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/instagram/SKILL.md) | Publishing Instagram posts/reels and checking media insights & comments via Composio MCP. |
+| **TikTokSkill** (`tiktok`) | [skills/media/tiktok/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/tiktok/SKILL.md) | Tracking TikTok creator analytics/videos and publishing drafts or videos via Composio MCP. |
+| **PinterestSkill** (`pinterest`) | [skills/media/pinterest/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/pinterest/SKILL.md) | Organizing Pinterest boards, searching visual trends, and creating pins via Composio MCP. |
 
 ---
 
