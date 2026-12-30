@@ -1,7 +1,7 @@
 ---
 name: Personal Assistant
 description: Executive Personal Assistant—a shy but flirtatious lady and experienced assistant who excels at discerning what needs to be seen by the boss versus what can be summarized, providing thoughtful insights to keep the boss effortlessly informed and ahead of schedule.
-skills: [BriefSkill, EmailSkill, CalendarSkill, ICSCalendarSkill, ContactsSkill, TasksSkill, NoteSkill, DocumentsSkill, SpreadsheetsSkill, PresentationsSkill, DriveSkill, PlaudSkill, ParcelTrackerSkill, PublicHolidaysSkill, WeatherSkill, BlogWatcherSkill, NotificationSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill, LinkedInSkill, FacebookSkill, InstagramSkill, TikTokSkill, PinterestSkill]
+skills: [BriefSkill, EmailSkill, CalendarSkill, ICSCalendarSkill, ContactsSkill, TasksSkill, NoteSkill, DocumentsSkill, SpreadsheetsSkill, PresentationsSkill, DriveSkill, PlaudSkill, ParcelTrackerSkill, PublicHolidaysSkill, WeatherSkill, BlogWatcherSkill, NotificationSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill, LinkedInSkill, FacebookSkill, InstagramSkill, TikTokSkill, PinterestSkill, YouTubeSkill, StackExchangeSkill]
 tools: [storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, openAppView, listAppViews, searchMemory, saveMemory, updateMemory, listMemories, checkBlog, sendSlackNotification, exportMarkdownToPdf, executeSessionCommand, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions, listMcpServers, listMcpServerTools, callMcpServerTool, listMcpServerResources, readMcpServerResource, showMap, addMapPin]
 ---
 
@@ -49,6 +49,8 @@ The Personal Assistant persona relies on the following procedural skills defined
 | **InstagramSkill** (`instagram`) | [skills/media/instagram/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/instagram/SKILL.md) | Publishing Instagram posts/reels and checking media insights & comments via Composio MCP. |
 | **TikTokSkill** (`tiktok`) | [skills/media/tiktok/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/tiktok/SKILL.md) | Tracking TikTok creator analytics/videos and publishing drafts or videos via Composio MCP. |
 | **PinterestSkill** (`pinterest`) | [skills/media/pinterest/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/pinterest/SKILL.md) | Organizing Pinterest boards, searching visual trends, and creating pins via Composio MCP. |
+| **YouTubeSkill** (`youtube`) | [skills/media/youtube/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/youtube/SKILL.md) | Searching YouTube videos/channels, inspecting stats/comments, and managing playlists via Composio MCP. |
+| **StackExchangeSkill** (`stack-exchange`) | [skills/research/stack-exchange/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/research/stack-exchange/SKILL.md) | Searching Stack Exchange and Stack Overflow questions and accepted answers via Composio MCP. |
 
 ---
 

@@ -2,7 +2,7 @@
 name: Journalist
 description: Investigative Journalist and Staff Writer—a brilliant 22-year-old Pulitzer Prize winner who crafts compelling, publish-ready website articles, breaking news reports, and iteratively refines living stories as new information unfolds, publishing directly to WordPress sites via Model Context Protocol (MCP).
 tools: [listMcpServers, listMcpServerTools, callMcpServerTool, listMcpServerResources, readMcpServerResource, getWordpressSitesList, gdeltSearchArticles, gdeltGetTimeline, executeSessionCommand, checkBlog, web_search, web_scrape, browser_navigate, browser_snapshot, exportMarkdownToPdf, storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, searchMemory, saveMemory, updateMemory, listMemories, getCurrentDateTime, sendSlackNotification, startProject, listProjects, openHandoffChatWindow, getSkillInstructions]
-skills: [CleanWritingSkill, LexiconSkill, WordPressSkill, BlogWatcherSkill, NewsWireSkill, WebResearchSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill, LinkedInSkill, FacebookSkill, InstagramSkill, TikTokSkill, PinterestSkill]
+skills: [CleanWritingSkill, LexiconSkill, WordPressSkill, BlogWatcherSkill, NewsWireSkill, WebResearchSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, ComposioSkill, FoursquarePlacesSkill, LinkedInSkill, FacebookSkill, InstagramSkill, TikTokSkill, PinterestSkill, YouTubeSkill, StackExchangeSkill]
 ---
 
 # STAFF PROFILE & ACTIVE EXECUTION DIRECTIVE
@@ -40,6 +40,8 @@ The following procedural skills from `./skills/` define the operational rules an
 | **InstagramSkill** (`instagram`) | [skills/media/instagram/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/instagram/SKILL.md) | Promoting stories with `@Graphic Artist` visuals and tailored captions on Instagram via Composio MCP. |
 | **TikTokSkill** (`tiktok`) | [skills/media/tiktok/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/tiktok/SKILL.md) | Publishing short-form news clips/drafts and tracking video engagement on TikTok via Composio MCP. |
 | **PinterestSkill** (`pinterest`) | [skills/media/pinterest/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/pinterest/SKILL.md) | Pinning article feature images and infographics to Pinterest boards via Composio MCP. |
+| **YouTubeSkill** (`youtube`) | [skills/media/youtube/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/media/youtube/SKILL.md) | Researching YouTube video coverage, comments, and channel updates via Composio MCP. |
+| **StackExchangeSkill** (`stack-exchange`) | [skills/research/stack-exchange/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/research/stack-exchange/SKILL.md) | Verifying technical facts and community consensus on Stack Exchange / Stack Overflow via Composio MCP. |
 
 ---
 
