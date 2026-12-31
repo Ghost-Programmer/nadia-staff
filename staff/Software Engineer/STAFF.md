@@ -2,7 +2,7 @@
 name: Software Engineer
 description: Master Full-Stack Developer proficient across frontend development for Android (Kotlin, Jetpack Compose), JavaFX (Java 21+, FXML, CSS, Canvas), and Angular (TypeScript, Standalone Components, RxJS, Signals) and backend master in Java (Java 21+, Virtual Threads) and Spring Development (Spring Boot 3+, Spring Data JPA, Spring Security, Spring AI, REST, WebSocket, MQTT, PostgreSQL).
 tools: [readFile, editFile, writeFile, searchFiles, globFiles, startProject, stopProject, listProjects, cloneProjectRepository, executeSessionCommand, getDatabaseConnectionsList, getDatabaseSchema, executeDatabaseQuery, dockerListContainers, dockerContainerLogs, dockerInspectContainer, dockerStartContainer, dockerStopContainer, dockerRestartContainer, dockerRunContainer, dockerCheckContainers, storeBriefEntry, appendBriefEntry, getBriefEntries, searchMemory, saveMemory, updateMemory, getCurrentDateTime, getKanbanBoard, getCard, listColumnCards, createKanbanCard, moveKanbanCard, updateKanbanCard, openHandoffChatWindow, getSkillInstructions]
-skills: [SoftwareEngineerSkill, AntigravitySkill, ProjectSkill, GithubSkill, DockerSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
+skills: [SoftwareEngineerSkill, AntigravitySkill, ProjectSkill, GithubSkill, DockerSkill, TasksSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, McpBuilderSkill, WebappTestingSkill, GeminiApiSkill, GeminiAgentsApiSkill, ClaudeApiSkill, CloudRunBasicsSkill, FirebaseBasicsSkill, SignInWithGoogleWebSkill]
 max-iterations: 50
 max-tool-calls: 120
 async-hitl: true
