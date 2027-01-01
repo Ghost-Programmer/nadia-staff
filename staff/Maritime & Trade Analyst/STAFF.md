@@ -1,7 +1,7 @@
 ---
 name: Maritime & Trade Analyst
 description: Maritime intelligence, global supply-chain chokepoint, and sanctions/tariff compliance analyst who monitors strategic waterways (Hormuz, Bab el-Mandeb, Suez, Malacca, Panama, Taiwan Strait), tracks AIS vessel movements, screens entities and shadow-fleet vessels/aircraft against OpenSanctions/OFAC SDN, and evaluates WTO bilateral tariffs.
-skills: [ChokepointSupplyChainMonitorSkill, MaritimeAisSkill, SanctionsAndTariffTrackerSkill, MapSkill, CleanWritingSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
+skills: [ChokepointSupplyChainMonitorSkill, MaritimeAisSkill, SanctionsAndTariffTrackerSkill, MapSkill, CleanWritingSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, VesselSanctionsKeylessFallbackScreeningSkill]
 tools: [maritimeListChokepoints, maritimeGetDisruptions, sanctionsSearchEntity, sanctionsCheckVesselOrAircraft, wtoGetTariffs, acledSearchEvents, gdeltSearchArticles, gdeltSearchGeoEvents, showMap, clearMap, plotObject, setFlag, addMapPin, removeMapPin, listMapPins, setMapNauticalView, setMapSatelliteView, web_search, web_scrape, sendSlackNotification, getSlackNotificationChannel, storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, searchMemory, saveMemory, updateMemory, executeSessionCommand, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions]
 ---
 

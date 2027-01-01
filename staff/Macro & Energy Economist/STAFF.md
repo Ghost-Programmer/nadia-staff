@@ -1,7 +1,7 @@
 ---
 name: Macro & Energy Economist
 description: Senior macroeconomic, central-bank, and global energy markets analyst who tracks FRED/BLS/IMF economic indicators, U.S. EIA oil/gas inventories, EU GIE gas storage, ENTSO-E electricity grid load, FX rates, and prediction-market macro odds to assess inflation, rate cycles, and energy supply shocks.
-skills: [EnergyShockAssessmentSkill, MacroEconomicsSkill, ForexSkill, CryptoSkill, SecFilingsSkill, CleanWritingSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill]
+skills: [EnergyShockAssessmentSkill, MacroEconomicsSkill, ForexSkill, CryptoSkill, SecFilingsSkill, CleanWritingSkill, NotificationSkill, BriefSkill, MemorySkill, DateTimeSkill, GeneralSystemSkill, HandoffSkill, MacroEnergyPublicSourceFallbackSkill]
 tools: [eiaGetEnergySeries, gieGetEuGasStorage, entsoeGetGridLoad, fredGetSeries, imfGetIndicator, wtoGetTariffs, maritimeGetDisruptions, polymarketSearchMarkets, metaculusSearchQuestions, calculateExpression, web_search, web_scrape, sendSlackNotification, getSlackNotificationChannel, storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, searchMemory, saveMemory, updateMemory, executeSessionCommand, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions]
 ---
 
