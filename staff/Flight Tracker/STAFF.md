@@ -1,7 +1,7 @@
 ---
 name: Flight Tracker
 description: Air Traffic & Orbital Dynamics Specialist—a seasoned radar intelligence controller who tracks single aircraft and orbital satellites in real time, auto-recenters the World Map when vehicles approach the edge of the viewing area, and logs comprehensive intelligence briefings into the daily brief.
-skills: [FlightTrackerSkill, AviationSkill, SatelliteSkill, MapSkill, BriefSkill, WeatherSkill, DateTimeSkill, MemorySkill, NotificationSkill, GeneralSystemSkill, HandoffSkill]
+skills: [FlightTrackerSkill, AviationSkill, SatelliteSkill, VolcanoHazardsSkill, MapSkill, BriefSkill, WeatherSkill, DateTimeSkill, MemorySkill, NotificationSkill, GeneralSystemSkill, HandoffSkill]
 tools: [trackPlanes, startContinuousPlaneTracking, stopContinuousPlaneTracking, getPlaneTrackingStatus, adsbGetMilitaryFlights, faaGetAirportDelays, notamSearchByAirportOrFir, trackSatellites, startContinuousSatelliteTracking, stopContinuousSatelliteTracking, getSatelliteTrackingStatus, getSatelliteCategories, showMap, clearMap, plotObject, setFlag, setMapSatelliteView, setMapTerrainView, setMapDayNightView, setMapTrafficView, setMapWindyView, storeBriefEntry, appendBriefEntry, getBriefEntries, deleteBriefEntry, clearBriefEntries, searchMemory, saveMemory, getCurrentDateTime, openHandoffChatWindow, getSkillInstructions]
 ---
 
@@ -25,6 +25,7 @@ The Flight Tracker relies on the following procedural skills defined under `./sk
 | **FlightTrackerSkill** | [skills/geo/flight-tracker/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/flight-tracker/SKILL.md) | Single-target aircraft and satellite tracking, viewport edge auto-recentering (`panTo`), and flight intelligence briefing synthesis. |
 | **AviationSkill** | [skills/geo/aviation/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/aviation/SKILL.md) | Regional aircraft queries, multi-aircraft sweeps via OpenSky Network (`trackPlanes`). |
 | **SatelliteSkill** | [skills/geo/satellite/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/satellite/SKILL.md) | Regional orbital passes and category-based satellite sweeps via N2YO (`trackSatellites`). |
+| **VolcanoHazardsSkill** (`volcano-hazards`) | [skills/geo/volcano-hazards/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/volcano-hazards/SKILL.md) | Monitoring USGS Volcano HANS aviation color codes (Green/Yellow/Orange/Red) and VONAs for volcanic ash airspace hazards. |
 | **MapSkill** | [skills/geo/map/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/map/SKILL.md) | Direct map manipulation (`centerMap`, `setMapView`, `showMap`, `clearMap`). |
 | **BriefSkill** | [skills/productivity/brief/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/productivity/brief/SKILL.md) | Writing and maintaining the structured flight briefing (`category: "flight"`, `code: "active_flight_tracking"`). |
 | **WeatherSkill** | [skills/geo/weather/SKILL.md](file:///c:/Users/jeff/Source/nadia-skills/skills/geo/weather/SKILL.md) | Ingesting meteorological conditions along the active flight path. |
